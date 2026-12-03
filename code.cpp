@@ -17,6 +17,7 @@ vector<int> BFS(const vector<int> adj[],int k,int v){
             if(!visited[adj[node][j]]){
                 visited[adj[node][j]]=1;
                 q.push(adj[node][j]);
+
             }
         }
     }
@@ -73,5 +74,6 @@ int main(){
         cout<<val<<" ";
     }
     cout<<endl;
+    cout<<"return 0\n";
     return 0;
 }
